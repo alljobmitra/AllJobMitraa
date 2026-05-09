@@ -1,0 +1,9 @@
+  =>  Project Name     : ALL JOB MITRA - Hyperlocal Service Marketplace Template
+
+  =>  Project Link     : ALL JOB MITRA Brand Transformation
+
+  =>  Project License  : https://htmlcodex.com/license (or read the LICENSE.txt file)
+
+  =>  Project Owner     : ALL JOB MITRA | Param Shelke
+
+  =>  Website         : https://alljobmitra.com
